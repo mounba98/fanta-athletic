@@ -1,4 +1,4 @@
-Allineato a: D135
+Allineato a: D136
 
 # Fanta Athletic — contesto per Claude
 
@@ -51,7 +51,8 @@ Il piano dell'utente, in ordine:
 
 ## Riprendi da qui (prossima sessione)
 
-**▶ D135 (10/11, dopo la G3, 3-5)**: Marta ha salvato il risultato ma non ha mai premuto "Pubblica punti provvisori"
+**▶ D136 (15/11)**: **definitivi G3 verificati** (Marta, 15/11 00.30; 1 correzione: MVP Hila; ricalcolo 16/16 identico, scontri e fazioni a posto; allenatori a 0). Prossima: velocità/efficienza, poi verifica dopo la G4 (ven 20/11 21.15, spostata dal 16/11).
+**D135 (10/11, dopo la G3, 3-5)**: Marta ha salvato il risultato ma non ha mai premuto "Pubblica punti provvisori"
 (live rimasta `aperta`): **provvisori G3 pubblicati da Claude** (16 squadre, revisione fino a gio 12/11 23.55), mini-gioco
 G3 già contato bene. Corretto: dopo il fischio un solo pulsante "Salva risultato e pubblica i punti"; pop-up admin
 "Punti da pubblicare" per partite finite e mai pubblicate. Commit `1c127c2` su GitHub, **pubblicato e verificato online l'11/11**. **Prossima sessione: verifica dei

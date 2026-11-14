@@ -1,4 +1,4 @@
-Allineato a: D135
+Allineato a: D136
 
 # Lega, stagione, competizioni — le parole giuste (per il multilega futuro)
 
