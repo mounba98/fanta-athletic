@@ -51,7 +51,7 @@ Il piano dell'utente, in ordine:
 
 ## Riprendi da qui (prossima sessione)
 
-**▶ D137 (15/11)**: Classifica Giocatori e Statistiche contavano una volta sola i bonus sì/no presi in più giornate (Convocazione, Guardalinee…): corretto, provato in locale 28/28; ricontrollate a schermo tutte le classifiche (Squadre, Per Giornata, Scontri, Supremo, Giocatori, Curva vs Piana, mini-gioco): giuste. **Da pubblicare.**
+**▶ D137 (15/11)**: Classifica Giocatori e Statistiche contavano una volta sola i bonus sì/no presi in più giornate (Convocazione, Guardalinee…): corretto, provato in locale 28/28; ricontrollate a schermo tutte le classifiche (Squadre, Per Giornata, Scontri, Supremo, Giocatori, Curva vs Piana, mini-gioco): giuste. **Pubblicato e verificato online il 15/11** (commit `aafeb2c`).
 **D136 (15/11)**: **definitivi G3 verificati** (Marta, 15/11 00.30; 1 correzione: MVP Hila; ricalcolo 16/16 identico, scontri e fazioni a posto; allenatori a 0). Prossima: velocità/efficienza, poi verifica dopo la G4 (ven 20/11 21.15, spostata dal 16/11).
 **D135 (10/11, dopo la G3, 3-5)**: Marta ha salvato il risultato ma non ha mai premuto "Pubblica punti provvisori"
 (live rimasta `aperta`): **provvisori G3 pubblicati da Claude** (16 squadre, revisione fino a gio 12/11 23.55), mini-gioco
