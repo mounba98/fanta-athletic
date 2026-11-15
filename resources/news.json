@@ -1,7 +1,23 @@
 {
   "_nota": "Novità dell'app (D116). La più recente in cima. audience: 'all' = tutti, 'admin' = solo admin. id unico e mai riusato. Testo: HTML semplice (b, i, br, a). Si pubblica insieme al sito. 'allineato' = ultima decisione del diario già valutata per le novità (controllo: scripts/check-coerenza.py).",
-  "allineato": "D136",
+  "allineato": "D137",
   "news": [
+    {
+      "id": "2026-11-15-classifica-giocatori",
+      "date": "2026-11-15",
+      "audience": "all",
+      "icon": "🔢",
+      "title": "Classifica Giocatori: totali corretti",
+      "intro": "Alcuni giocatori avevano in classifica meno punti di quelli presi davvero.",
+      "items": [
+        "Bonus come la <b>Convocazione</b> o il <b>Guardalinee</b>, presi in più giornate, venivano contati <b>una volta sola</b> nel totale della stagione. Ora contano tutte le volte.",
+        "Esempi: Cesari passa da 4 a <b>9</b>, Mori da 13 a <b>15</b>, Hila da 5 a <b>6</b>.",
+        "Lo stesso vale per le schede di giocatori e allenatori in <b>Statistiche</b>.",
+        "I <b>punti delle squadre</b>, la classifica generale e gli scontri diretti <b>non cambiano</b>: erano già giusti."
+      ],
+      "link": "classifiche.html",
+      "linkLabel": "Apri le Classifiche"
+    },
     {
       "id": "2026-11-10-live-un-pulsante",
       "date": "2026-11-10",

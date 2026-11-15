@@ -1101,7 +1101,8 @@
       const totalPoints = Object.entries(selection).reduce((sum, [rid, val]) => {
         const rule = statsState.ruleById.get(rid);
         if (!rule) return sum;
-        const amount = rule.input === 'counter' ? Number(val || 0) : (val ? 1 : 0);
+        // val è già il conteggio di tutte le giornate (sì/no contato 1 per giornata): non va riportato a 1 (D137)
+        const amount = Number(val || 0);
         return sum + amount * Number(rule.valore || 0);
       }, 0);
 
@@ -1151,7 +1152,8 @@
       const totalPoints = Object.entries(selection).reduce((sum, [rid, val]) => {
         const rule = statsState.ruleById.get(rid);
         if (!rule) return sum;
-        const amount = rule.input === 'counter' ? Number(val || 0) : (val ? 1 : 0);
+        // val è già il conteggio di tutte le giornate (sì/no contato 1 per giornata): non va riportato a 1 (D137)
+        const amount = Number(val || 0);
         return sum + amount * Number(rule.valore || 0);
       }, 0);
 
