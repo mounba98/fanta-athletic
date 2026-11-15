@@ -15,6 +15,8 @@ Allineato a: D137
 - [ ] SC-010 fazioni (come si contano e come si mostrano) e SC-009 (app pronta per gli store?): da decidere con l'utente.
 - [ ] Riprovare Formazioni sul telefono vero (tocchi su campo e lista).
 - [x] **Provvisori G3 pubblicati da Claude il 10/11 (D135)**: Marta aveva salvato il risultato ma non premuto Pubblica; mini-gioco G3 contato bene. Corretto: un pulsante solo dopo il fischio + pop-up admin.
+- [ ] **Fantechi G3**: una sola "Esultanza sotto la curva" con 2 gol; se erano due, Marta la aggiunge dal Calcolo giornata (D137, da chiedere a lei).
+- [ ] **Media della fazione** diversa tra pagina Contest (13,0 = su chi ha votato) e Classifiche › Curva vs Piana (11,8 = su tutte le squadre): uniformare insieme a SC-010.
 - [x] **Classifica Giocatori corretta (D137), pubblicata e verificata online il 15/11**: bonus sì/no presi in più giornate contati una volta sola, anche in Statistiche. Provata in locale: resta commit, push e pubblicazione, poi verifica online. **Da ora la verifica dopo ogni giornata confronta tutte le classifiche mostrate** (Squadre, Per Giornata, Scontri, Supremo, Giocatori, Curva vs Piana, mini-gioco) con i dati salvati.
 - [x] **Definitivi G3 verificati il 15/11 (D136)**: pubblicati da Marta, 1 correzione (MVP Hila), ricalcolo 16/16 identico, scontri e fazioni a posto; allenatori a 0. ~~(Marta; allenatori senza voci nel foglio: controllare in revisione) **(D134)** (Marta avvisata il 09/11). Dopo i provvisori: ricontrollo in sola lettura (`days/G3` = provvisori della live più Imbattibilità, `results/G3` provvisorio con 16 squadre, `live.calcolato`, mini-gioco G3 contato, ricalcolo indipendente con `DayCalc`). Poi lo stesso dopo i definitivi.~~
 
