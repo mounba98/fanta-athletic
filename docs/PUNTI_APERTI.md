@@ -1,6 +1,8 @@
-Allineato a: D137
+Allineato a: D138
 
 # Stagione 2026/27 in corso — cosa manca, in ordine (stato al 09/11/2026, D134)
+
+**D138 (23/11): G4 verificata** (16/16 identiche al ricalcolo). Aperto: [x] Formazione G4 dei Pettegole inserita su decisione di Marta (33,5 punti). [x] Voto X G4 dei Pettegole: non si inserisce (vale 0; regola da cambiare solo se in futuro serve davvero). [ ] In coda, non urgente: registro dei tentativi di salvataggio (formazione/mini-gioco) e ultima apertura dell'app; si fa se Marta lo ritiene necessario. [ ] Verifica dopo la G5 (lun 23/11 21.00).
 
 **▶ PROSSIMA SESSIONE — PARTI DA QUI: velocità/efficienza** (definitivi G3 verificati il 15/11, D136; dopo la G4 di ven 20/11 21.15 (spostata dal 16/11) stessa verifica). La G3 è rimasta non pubblicata dopo il fischio finale (D135): provvisori pubblicati da Claude il 10/11, Partita live con un pulsante solo dopo il fischio e pop-up "Punti da pubblicare" agli admin. Dopo i definitivi di Marta: ricontrollo in sola lettura (voce "G3" qui sotto). Poi la scaletta "velocità, efficienza e funzioni".
 
