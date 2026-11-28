@@ -1,10 +1,10 @@
-Allineato a: D138
+Allineato a: D139
 
 # Stagione 2026/27 in corso — cosa manca, in ordine (stato al 09/11/2026, D134)
 
 **D138 (23/11): G4 verificata** (16/16 identiche al ricalcolo). Aperto: [x] Formazione G4 dei Pettegole inserita su decisione di Marta (33,5 punti). [x] Voto X G4 dei Pettegole: non si inserisce (vale 0; regola da cambiare solo se in futuro serve davvero). [ ] In coda, non urgente: registro dei tentativi di salvataggio (formazione/mini-gioco) e ultima apertura dell'app; si fa se Marta lo ritiene necessario. [ ] Verifica dopo la G5 (lun 23/11 21.00).
 
-**▶ PROSSIMA SESSIONE — PARTI DA QUI: verifica dopo la G5 (lun 23/11), poi velocità/efficienza** (G3 verificata il 15/11, D136; G4 il 23/11, D138). La G3 è rimasta non pubblicata dopo il fischio finale (D135): provvisori pubblicati da Claude il 10/11, Partita live con un pulsante solo dopo il fischio e pop-up "Punti da pubblicare" agli admin. Dopo i definitivi di Marta: ricontrollo in sola lettura (voce "G3" qui sotto). Poi la scaletta "velocità, efficienza e funzioni".
+**▶ PROSSIMA SESSIONE — PARTI DA QUI: verifica dopo la G6 (lun 30/11 21.15), poi velocità/efficienza** (G3 verificata il 15/11, D136; G4 il 23/11, D138; G5 il 28/11, D139: risultato invertito e poi corretto da Marta, mini-gioco ricontato bene). La G3 è rimasta non pubblicata dopo il fischio finale (D135): provvisori pubblicati da Claude il 10/11, Partita live con un pulsante solo dopo il fischio e pop-up "Punti da pubblicare" agli admin. Dopo i definitivi di Marta: ricontrollo in sola lettura (voce "G3" qui sotto). Poi la scaletta "velocità, efficienza e funzioni".
 
 **Il 27/10 (D130)**, dopo la G1, tutto corretto, pubblicato e verificato online: Formazioni senza formazione vecchia, "Pubblica come squadra", cookie/Novità su Android, Partita live (fogli di prova ignorati, fischio finale = provvisori se si è soli, convocati confermati al fischio, revisione che si riapre da sola, presenze nelle Correzioni, modulo Correzioni spiegato e con bozza), tifoseria della squadra, mini-gioco **un voto per squadra** con conteggio automatico ed elenco di chi ha votato, **squadra solo con invito** (pagine + regola), Home con sfida a colori e avviso provvisori snello; Classifiche al telefono (Punti degli Scontri visibili, Supremo intero, partecipazione con chi non ha votato) e classifica del mini-gioco con tutte le 16 squadre. Regole in Console pubblicate. **G1 calcolata da Claude** (provvisori) e mini-gioco G1 contato.
 

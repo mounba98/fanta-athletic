@@ -1,4 +1,4 @@
-Allineato a: D138
+Allineato a: D139
 
 # Fanta Athletic — contesto per Claude
 
@@ -51,7 +51,8 @@ Il piano dell'utente, in ordine:
 
 ## Riprendi da qui (prossima sessione)
 
-**▶ D138 (23/11)**: verifica G4 (sola lettura): 16/16 identiche al ricalcolo, scontri, fazioni, mini-gioco e Classifica Squadre a posto; Pettegole senza traccia di tentativi, formazione G4 inserita su decisione di Marta (33,5; voto X non inseribile dall'admin, vale 0). Prossima: verifica dopo la G5 (lun 23/11 21.00).
+**▶ D139 (28/11)**: verifica G5 (sola lettura): risultato invertito da Marta e poi corretto (Firenze Nova 1 – Athletic 3), mini-gioco ricontato bene (57 voti della stagione giusti), 16/16 squadre identiche al ricalcolo, scontri, fazioni e tutte le classifiche a posto. Prossima: verifica dopo la G6 (lun 30/11 21.15), poi velocità.
+**D138 (23/11)**: verifica G4 (sola lettura): 16/16 identiche al ricalcolo, scontri, fazioni, mini-gioco e Classifica Squadre a posto; Pettegole senza traccia di tentativi, formazione G4 inserita su decisione di Marta (33,5; voto X non inseribile dall'admin, vale 0). Prossima: verifica dopo la G5 (lun 23/11 21.00).
 **D137 (15/11)**: Classifica Giocatori e Statistiche contavano una volta sola i bonus sì/no presi in più giornate (Convocazione, Guardalinee…): corretto, provato in locale 28/28; ricontrollate a schermo tutte le classifiche (Squadre, Per Giornata, Scontri, Supremo, Giocatori, Curva vs Piana, mini-gioco): giuste. **Pubblicato e verificato online il 15/11** (commit `aafeb2c`).
 **D136 (15/11)**: **definitivi G3 verificati** (Marta, 15/11 00.30; 1 correzione: MVP Hila; ricalcolo 16/16 identico, scontri e fazioni a posto; allenatori a 0). Prossima: velocità/efficienza, poi verifica dopo la G4 (ven 20/11 21.15, spostata dal 16/11).
 **D135 (10/11, dopo la G3, 3-5)**: Marta ha salvato il risultato ma non ha mai premuto "Pubblica punti provvisori"
