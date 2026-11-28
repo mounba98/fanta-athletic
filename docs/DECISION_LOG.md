@@ -4601,4 +4601,6 @@ Richiesta di Iacopo: Marta aveva inserito il risultato della G5 (Firenze Nova–
 6. **Scontri diretti G5**: 8 partite identiche al ricalcolo, nessun pareggio.
 7. **Tutte le classifiche a schermo** (metodo D137): Classifica Squadre 16/16 = somma G1–G5 (KarlFans 168 in testa); Per Giornata G5 16/16; Scontri diretti 16/16 (punti, G V N P); Supremo 16/16; Classifica Giocatori 29/29 (Mori 24, Caterino 23, Fantechi 20); Curva vs Piana 355 (mini-gioco 280 + bonus 75) contro 108 (70 + 38), bonus per giornata e mini-gioco per giornata uguali ai dati.
 8. Nota: la sessione nel browser di prova si era scollegata, Iacopo ha rifatto l'accesso.
-Prossimo passo: G6 lun 30/11 alle 21.15 in casa (Amatori Porta Romana), poi la solita verifica; in coda la sessione velocità/efficienza.
+9. **SC-012** (il messaggio automatico per invitare a giocare il mini-gioco dice "Athletic Brescia" invece di "Athletic 2018"): letto, rimandato alla prossima sessione su scelta dell'utente.
+10. **Chiusura sessione (28/11)**: commit `5d420be` (diario D139) e questo; cartella pulita (fuori da Git solo `.DS_Store`, `.firebase/`, `_secondo-cervello/`, `backups-firestore/`); niente da pubblicare sul sito (solo documenti). Nota per il Secondo Cervello aggiornata.
+Prossimo passo: SC-012 (breve); G6 lun 30/11 alle 21.15 in casa (Amatori Porta Romana), poi la solita verifica; in coda la sessione velocità/efficienza.
