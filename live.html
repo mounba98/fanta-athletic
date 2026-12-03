@@ -264,11 +264,20 @@
       } else if (S.tab === 'gio') {
         const cid = S.conv ? C.rid(S.conv) : null;
         const list = S.players.filter(p => cid && count('players', p.id, cid));
-        const show = list.length ? list : S.players;
-        if (!list.length) h += '<p class="info">Nessun convocato segnato: mostro tutti. Consiglio: prima segna i convocati.</p>';
-        h += '<div class="grid">' + show.map(p => { const pts = C.points(S.sheet.players[p.id], S.rules.players);
+        // I non convocati restano sempre raggiungibili (SC-014, G6): possono prendere
+        // "presente in tifo", "canta" e gli altri bonus di chi non gioca.
+        const keyOf = p => { const pts = C.points(S.sheet.players[p.id], S.rules.players);
           return '<button class="key" data-open="p|' + p.id + '">' + esc(pname(p.id)) + '<span class="sub">' + esc(p.role || '') + '</span>' +
-            (pts ? '<span class="badge ' + (pts < 0 ? 'neg' : '') + '">' + fmt(pts) + '</span>' : '') + '</button>'; }).join('') + '</div>';
+            (pts ? '<span class="badge ' + (pts < 0 ? 'neg' : '') + '">' + fmt(pts) + '</span>' : '') + '</button>'; };
+        if (!list.length) {
+          h += '<p class="info">Nessun convocato segnato: mostro tutti. Consiglio: prima segna i convocati.</p>';
+          h += '<div class="grid">' + S.players.map(keyOf).join('') + '</div>';
+        } else {
+          const others = S.players.filter(p => !list.includes(p));
+          h += '<div class="grid">' + list.map(keyOf).join('') + '</div>';
+          if (others.length) h += '<p class="info" style="margin-top:16px;">Non convocati (tifo, canta, squalificati…)</p>' +
+            '<div class="grid">' + others.map(keyOf).join('') + '</div>';
+        }
       } else if (S.tab === 'all') {
         h += '<div class="grid">' + S.coaches.map(c => { const pts = C.points(S.sheet.coaches[c.id], S.rules.coaches);
           return '<button class="key" data-open="c|' + c.id + '">' + esc(c.name) + '<span class="sub">Allenatore</span>' + (pts ? '<span class="badge ' + (pts < 0 ? 'neg' : '') + '">' + fmt(pts) + '</span>' : '') + '</button>'; }).join('') + '</div>';
@@ -747,9 +756,10 @@
     init();
   </script>
   <script src="resources/navbar.js?v=20261024b"></script>
-  <script src="resources/mobile-menu.js?v=20261109"></script>
+  <script src="resources/mobile-menu.js?v=20261203"></script>
   <script src="resources/edge-swipe-menu.js?v=20260925"></script>
   <script src="resources/bottom-nav.js?v=20261024b"></script>
   <script src="resources/theme.js?v=20260925b"></script>
+  <script src="resources/natale.js?v=20261203"></script>
 </body>
 </html>

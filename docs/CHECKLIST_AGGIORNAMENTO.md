@@ -1,4 +1,4 @@
-Allineato a: D139
+Allineato a: D140
 
 # Checklist di ogni aggiornamento — cosa deve seguire una modifica
 

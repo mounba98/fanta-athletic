@@ -417,7 +417,7 @@
       let html = '';
       
       filtered.forEach(match => {
-        const isHome = match.homeTeam === 'Athletic Brescia';
+        const isHome = /^athletic/i.test(String(match.homeTeam || '').trim());
         const opponent = isHome ? match.awayTeam : match.homeTeam;
         const location = isHome ? '🏠 Casa' : '✈️ Trasferta';
         
@@ -443,7 +443,7 @@
             
             <div class="match-teams">
               <div class="team home ${homeClass}">
-                <div class="team-logo">ATH</div>
+                <div class="team-logo">${isHome ? 'ATH' : opponent.substring(0, 3).toUpperCase()}</div>
                 <div class="team-name">${match.homeTeam}</div>
                 ${hasResult ? `<div class="team-score">${match.homeScore}</div>` : ''}
               </div>
@@ -451,7 +451,7 @@
               <div class="vs">VS</div>
               
               <div class="team away ${awayClass}">
-                <div class="team-logo">${opponent.substring(0, 3).toUpperCase()}</div>
+                <div class="team-logo">${isHome ? opponent.substring(0, 3).toUpperCase() : 'ATH'}</div>
                 <div class="team-name">${match.awayTeam}</div>
                 ${hasResult ? `<div class="team-score">${match.awayScore}</div>` : ''}
               </div>
@@ -486,5 +486,6 @@
 
     init();
   </script>
+  <script src="resources/natale.js?v=20261203"></script>
 </body>
 </html>

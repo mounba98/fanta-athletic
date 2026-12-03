@@ -1,7 +1,38 @@
 {
   "_nota": "Novità dell'app (D116). La più recente in cima. audience: 'all' = tutti, 'admin' = solo admin. id unico e mai riusato. Testo: HTML semplice (b, i, br, a). Si pubblica insieme al sito. 'allineato' = ultima decisione del diario già valutata per le novità (controllo: scripts/check-coerenza.py).",
-  "allineato": "D139",
+  "allineato": "D140",
   "news": [
+    {
+      "id": "2026-12-03-regolamento",
+      "date": "2026-12-03",
+      "audience": "all",
+      "icon": "📖",
+      "title": "Il Regolamento, e un po' di Natale",
+      "intro": "Tutte le regole del gioco in una pagina sola.",
+      "items": [
+        "Nuova pagina <b>Regolamento</b>: formazione, come si fanno i punti, l'elenco di <b>tutti i bonus e malus</b> con i loro valori, classifiche, mini-gioco e Curva vs Piana. La trovi in cima alla <b>Bacheca</b> e nel menu ☰.",
+        "L'elenco dei bonus è preso direttamente dall'app: se gli admin cambiano un valore, la pagina è già aggiornata.",
+        "Fino al 6 gennaio un po' di <b>neve</b> e un festone in alto. Se la neve ti dà fastidio, tocca il <b>cappellino</b> sul pulsante ☰ per toglierla (e di nuovo per rimetterla).",
+        "<b>Partite Athletic</b>: le partite in casa erano segnate tutte \"in trasferta\". Sistemato."
+      ],
+      "link": "regolamento.html",
+      "linkLabel": "Apri il Regolamento"
+    },
+    {
+      "id": "2026-12-03-live-non-convocati",
+      "date": "2026-12-03",
+      "audience": "admin",
+      "icon": "📣",
+      "title": "Partita live: i non convocati ci sono sempre",
+      "intro": "Alla 6ª giornata non si potevano dare a Calosi e agli altri non convocati i punti di tifo e canto durante la partita.",
+      "items": [
+        "Nella scheda <b>Giocatori</b> della Partita live, una volta segnati i convocati, l'elenco mostrava <b>solo i convocati</b>.",
+        "Ora i convocati restano in alto e sotto c'è il gruppo <b>Non convocati (tifo, canta, squalificati…)</b>: si toccano come gli altri.",
+        "6ª giornata ricontrollata: le correzioni di Marta (Calosi, Bongianni, Landi e le altre) sono contate <b>una volta sola</b>, punti giusti per tutte le 16 squadre."
+      ],
+      "link": "live.html",
+      "linkLabel": "Apri la Partita live"
+    },
     {
       "id": "2026-11-15-classifica-giocatori",
       "date": "2026-11-15",

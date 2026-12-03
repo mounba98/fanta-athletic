@@ -524,7 +524,13 @@
     /* Tema scuro (D122): la regola comune di sheet.css ingrigisce i pulsanti senza classe .btn; questi devono restare colorati */
     html:root.dark button:not(.btn).image-preview-remove { background: rgba(146, 1, 0, 0.9); color: #fff; border: none; }
     html:root.dark button:not(.btn).post-menu-btn, html:root.dark button:not(.btn).emoji-btn { background: transparent; border-color: transparent; }
-  </style>
+      .rules-banner { position:relative; display:flex; align-items:center; gap:12px; padding:12px 14px; margin-bottom:12px; border-radius:16px; background:var(--card); box-shadow:var(--shadow); color:var(--text); text-decoration:none; border:1px solid rgba(148,163,184,.25); }
+    .rules-banner svg { color:var(--gold,#facc15); flex-shrink:0; }
+    .rules-banner .rb-t { display:flex; flex-direction:column; min-width:0; flex:1; }
+    .rules-banner .rb-t b { font-size:15px; }
+    .rules-banner .rb-t small { font-size:12px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .rules-banner .rb-go { font-size:13px; font-weight:700; color:var(--muted); white-space:nowrap; }
+</style>
   <!-- Icone app (D105): logo Athletic 2018 su fondo #0c1318 -->
   <link rel="icon" type="image/png" sizes="32x32" href="/resources/app-icons/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="48x48" href="/resources/app-icons/favicon-48.png" />
@@ -540,6 +546,12 @@
   </header>
 
   <main class="container bacheca-container">
+    <!-- Regolamento per i giocatori (SC-013, D140) -->
+    <a href="regolamento.html" class="rules-banner"><span class="fa-new" data-new-until="2026-12-17">New</span>
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5v14zM4 19.5A2.5 2.5 0 006.5 22H20v-5"/><path d="M9 7h7M9 11h5"/></svg>
+      <span class="rb-t"><b>Regolamento</b><small>Punti, formazione, classifiche</small></span>
+      <span class="rb-go">Leggi →</span>
+    </a>
     <!-- Schede Messaggi | Novità app (D116b) -->
     <div class="fa-seg" role="tablist">
       <button type="button" role="tab" id="segMsg" class="on" data-tab="msg">Messaggi</button>
@@ -1812,7 +1824,7 @@
       show(location.hash === '#novita' ? 'novita' : 'msg');
     })();
   </script>
-  <script src="resources/mobile-menu.js?v=20261109"></script>
+  <script src="resources/mobile-menu.js?v=20261203"></script>
   <script src="resources/edge-swipe-menu.js?v=20260925"></script>
   <script src="resources/faction.js?v=20261027"></script>
   <script src="resources/faction-gate.js?v=20260924"></script>
@@ -1833,5 +1845,6 @@
   
   <!-- Toast Container -->
   <div id="toastContainer" class="toast-container"></div>
+  <script src="resources/natale.js?v=20261203"></script>
 </body>
 </html>

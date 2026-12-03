@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contest Pronostici | Athletic Brescia</title>
+  <title>Mini-gioco 1-X-2 | Fanta Athletic 2018</title>
   <script src="resources/theme-preload.js?v=20260925b"></script>
   <!-- Questa pagina usava var(--bg)/var(--text)/var(--card) senza mai
        caricare il foglio di stile che le definisce: risultato, sfondo e
@@ -389,7 +389,7 @@
           <div class="match-teams">
             <div class="team">
               <div class="team-logo" id="homeTeamLogo">ATH</div>
-              <div class="team-name" id="homeTeamName">Athletic Brescia</div>
+              <div class="team-name" id="homeTeamName">Athletic 2018</div>
             </div>
             <div class="vs">VS</div>
             <div class="team">
@@ -618,7 +618,7 @@
         <small>Voti per: <strong>${state.teamName || 'la tua squadra'}</strong> (${teamName}) • un voto per squadra, vale l'ultimo • esito giusto = ${CS.POINTS.correct} punti</small>
       `;
 
-      document.getElementById('homeTeamName').textContent = match.homeTeam || 'Athletic Brescia';
+      document.getElementById('homeTeamName').textContent = match.homeTeam || 'Athletic 2018';
       document.getElementById('awayTeamName').textContent = match.awayTeam || 'Avversario';
       document.getElementById('homeTeamLogo').textContent = (match.homeTeam || 'ATH').substring(0, 3).toUpperCase();
       document.getElementById('awayTeamLogo').textContent = (match.awayTeam || '???').substring(0, 3).toUpperCase();
@@ -717,5 +717,6 @@
 
     init();
   </script>
+  <script src="resources/natale.js?v=20261203"></script>
 </body>
 </html>

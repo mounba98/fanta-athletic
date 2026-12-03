@@ -21,6 +21,7 @@
     { href: 'archivio.html', label: 'Albo d\'oro', icon: '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--gold)"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4zM7 6H4v2a3 3 0 003 3M17 6h3v2a3 3 0 01-3 3"/></svg>', priority: 7 },
     { href: 'statistiche.html', label: 'Statistiche', icon: '<img src="resources/icons/statistiche.png" alt="Statistiche" />', priority: 7 },
     { href: 'bacheca.html', label: 'Bacheca', icon: '<img src="resources/icons/bacheca.png" alt="Bacheca" />', priority: 8 },
+    { href: 'regolamento.html', label: 'Regolamento', icon: '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--gold)"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5v14zM4 19.5A2.5 2.5 0 006.5 22H20v-5"/><path d="M9 7h7M9 11h5"/></svg>', priority: 8 },
     { href: 'profile.html', label: 'Profilo', icon: '<img src="resources/icons/profilo.png" alt="Profilo" />', priority: 9 },
     { href: 'notifications.html', label: 'Notifiche', icon: '<img src="resources/icons/notifiche.png" alt="Notifiche" />', priority: 10 }
   ];

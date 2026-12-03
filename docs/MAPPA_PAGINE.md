@@ -1,8 +1,8 @@
-Allineato a: D139
+Allineato a: D140
 
 # Mappa delle pagine — a cosa serve ogni file
 
-Indice rapido degli 81 file `.html` ancora attivi nella cartella principale,
+Indice rapido degli 82 file `.html` ancora attivi nella cartella principale,
 così non serve aprirli uno per uno per capire cosa fanno. Aggiornare
 questa mappa quando si aggiunge, rinomina o archivia una pagina.
 
@@ -74,6 +74,7 @@ nomi di classe generici che vanno in conflitto.
 | `live.html` | Partita live: pannello a tasti per segnare bonus/malus durante la partita, doppio controllo tra admin, revisione 48h (D093) |
 | `admin-stagione.html` | Parametri della stagione, archiviazione, apertura stagione nuova (D087) |
 | `archivio.html` | Archivio stagioni / albo d'oro, per tutti (D087); classifica giocatori dalla copia archiviata, con i nomi di quella stagione (D123) |
+| `regolamento.html` | Regolamento per i giocatori (SC-013, D140): formazione, punti, bonus/malus letti dalle regole attive della lega, classifiche, mini-gioco, Curva vs Piana; numeri presi dalla Stagione. Banner in Bacheca e voce nel menu ☰ |
 | `archivio-athletic.html` | Archivio Athletic: statistiche dei giocatori veri stagione per stagione, scheda giocatore (D109, motore `resources/athletic-stats.js`) |
 | `admin-contest.html` | Mini-gioco Curva vs Piana: calcolo punti (di solito automatico al salvataggio del risultato, D130), classifica, testo WhatsApp (D069) |
 | `admin-fazioni.html` | Fazione delle squadre e nomi reali dei giocatori (D073) |
