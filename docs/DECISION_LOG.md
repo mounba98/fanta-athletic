@@ -4616,4 +4616,5 @@ Richiesta di Iacopo: verifica dopo la G6 (Athletic 2018 – Amatori Porta Romana
 7. **SC-014.3, foto squadra dal telefono**: rimandata dall'utente (serve anche una regola del database da pubblicare in Console). Resta in `docs/PUNTI_APERTI.md`.
 8. Nota: in Home "Prossima partita" dice "Nessuna partita in calendario": la G7 non è ancora nel Calendario Athletic (compito degli admin; anche formazione e mini-gioco ne dipendono).
 9. Parti collegate: Novità per i giocatori (Regolamento, neve, Partite Athletic) e per gli admin (non convocati nella live); guida admin (scheda Giocatori della live, `guida-allineata` D140; **PDF da rifare quando conviene**, modifica piccola); mappa pagine (82); etichetta "New" sul banner fino al 17/12.
+10. **Pubblicato e verificato online il 03/12** (commit `6854e44`): sul sito ci sono live con i non convocati, `regolamento.html`, banner in Bacheca, voce di menu, `natale.js`, Partite Athletic corretta, titolo del mini-gioco "Fanta Athletic 2018", Novità D140.
 Prossimo passo: commit e pubblicazione su conferma dell'utente; verifica dopo la G7 (quando sarà nel Calendario); poi foto squadra dal telefono (SC-014.3) o la sessione velocità.
